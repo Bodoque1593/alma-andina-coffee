@@ -1,0 +1,15 @@
+{
+  "Navbar": {
+    "home": "Inicio",
+    "shop": "Tienda",
+    "methods": "Métodos",
+    "kits": "Kits",
+    "business": "Negocios",
+    "cart": "Carrito"
+  },
+
+  "Home": {
+    "title": "Café de origen colombiano",
+    "subtitle": "Especialidad, tradición y experiencia."
+  }
+}

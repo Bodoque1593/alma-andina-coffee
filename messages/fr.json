@@ -1,0 +1,15 @@
+{
+  "Navbar": {
+    "home": "Accueil",
+    "shop": "Boutique",
+    "methods": "Méthodes",
+    "kits": "Kits",
+    "business": "Entreprises",
+    "cart": "Panier"
+  },
+
+  "Home": {
+    "title": "Café de spécialité colombien",
+    "subtitle": "Origine, tradition et expérience."
+  }
+}

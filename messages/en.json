@@ -1,0 +1,15 @@
+{
+  "Navbar": {
+    "home": "Home",
+    "shop": "Shop",
+    "methods": "Brewing",
+    "kits": "Kits",
+    "business": "Business",
+    "cart": "Cart"
+  },
+
+  "Home": {
+    "title": "Colombian Specialty Coffee",
+    "subtitle": "Origin, tradition and experience."
+  }
+}
